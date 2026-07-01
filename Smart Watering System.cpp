@@ -4,7 +4,7 @@ using namespace std;
 
 int main()
 {
-	
+	// Added input validation
 double pH,temperature;
 char choice;
 
