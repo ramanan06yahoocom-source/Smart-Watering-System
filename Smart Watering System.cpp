@@ -55,7 +55,7 @@ else
 	cout<<"Water pH Status  :Alkaline\n";
 }
 
-//Temperature Status'
+//Temperatus Status
 if(temperature < 15)
 {
 	cout<<"Temperature Status : Too Cold\n";
